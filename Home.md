@@ -1,7 +1,3 @@
-
-![image-product-mobile](https://user-images.githubusercontent.com/103568406/179244646-7df2a993-d02e-4c7a-b195-007d67ccd24f.jpg)
-
-***
 Welcome to the FEM-Challenge wiki!
 <!DOCTYPE html>
 <html lang="en">
